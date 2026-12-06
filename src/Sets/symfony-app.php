@@ -27,9 +27,6 @@ return static function (RectorConfig $containerConfigurator) : void {
     $containerConfigurator->import(SetList::PRIVATIZATION);
     $containerConfigurator->import(SetList::CARBON);
     $containerConfigurator->import(SetList::DEAD_CODE);
-    $containerConfigurator->import(SetList::EARLY_RETURN);
-    $containerConfigurator->import(SetList::NAMING);
-    $containerConfigurator->import(SetList::INSTANCEOF);
     $containerConfigurator->import(SymfonySetList::CONFIGS);
 
     // Require deeper evaluation
